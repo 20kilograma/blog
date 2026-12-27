@@ -1,7 +1,7 @@
 # >> About | 20kilograma
 
 <div style="display: flex; align-items: center; gap: 20px;">
-  <img style="border-radius: 10px;" src="https://www.gravatar.com/avatar/88c6e5d475ee71a0c2339d41ca6a3ef2?d=identicon&s=280" width="280" height="280">
+  <img style="border-radius: 10px;" src="assets/images/avatar.png" width="280" height="280">
 
   <div>
     <ul>
@@ -13,25 +13,25 @@
     </ul>
     <div style="display: flex; gap: 10px; margin-top: 10px;">
       <a target="_blank" href="https://hackerone.com/20kilograma?type=user">
-        <img width="40" height="40" src="https://images.crunchbase.com/image/upload/c_lpad,f_auto,q_auto:eco,dpr_1/dgsrzgjf4paklpbom6uj">
+        <img width="40" height="40" src="assets/images/social/hackerone.jpg">
       </a>
       <a target="_blank" href="https://twitter.com/kirareysV2">
-        <img width="40" height="40" src="https://static.dezeen.com/uploads/2023/07/x-logo-twitter-elon-musk_dezeen_2364_col_0.jpg">
+        <img width="40" height="40" src="assets/images/social/x.jpg">
       </a>
       <a target="_blank" href="https://app.intigriti.com/researcher/profile/0xkira">
-        <img width="40" height="40" src="https://pbs.twimg.com/media/D70adQEXoAsh19Q.jpg">
+        <img width="40" height="40" src="assets/images/social/intigriti.jpg">
       </a>
       <a target="_blank" href="https://github.com/20kilograma">
-        <img width="40" height="40" src="https://cdn.simpleicons.org/github/ffffff">
+        <img width="40" height="40" src="assets/images/social/github.svg">
       </a>
       <a target="_blank" href="https://huntr.com/users/20kilograma/">
-        <img width="40" height="40" src="https://avatars.githubusercontent.com/u/28839565?v=4">
+        <img width="40" height="40" src="assets/images/social/huntr.png">
       </a>
       <a target="_blank" href="https://leetcode.com/20kilograma/">
-        <img width="40" height="40" src="https://cdn.simpleicons.org/leetcode/ffffff">
+        <img width="40" height="40" src="assets/images/social/leetcode.svg">
       </a>
       <a target="_blank" href="https://yeswehack.com/hunters/20kilograma">
-        <img width="40" height="40" src="https://cdn.theorg.com/061445ca-20e5-4d15-819a-bcb80079e553_medium.jpg">
+        <img width="40" height="40" src="assets/images/social/yeswehack.jpg">
       </a>
     </div>
   </div>

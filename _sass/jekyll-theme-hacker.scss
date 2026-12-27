@@ -536,7 +536,7 @@ td {
   transition: filter 0.18s ease, opacity 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
 }
 
-#main_content a[target="_blank"] > img[width="40"][src*="simpleicons"] {
+#main_content a[target="_blank"] > img[width="40"][src$=".svg"] {
   object-fit: contain;
   padding: 8px;
   background: #1c1c21;
